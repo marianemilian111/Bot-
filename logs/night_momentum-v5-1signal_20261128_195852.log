@@ -1,0 +1,459 @@
+2026-11-28 19:58:52 INFO     start balance=$250.00
+2026-11-28 19:58:52 INFO     strategy=momentum-v5-1signal fingerprint=d9d4191e906de84d rules={"baseline": "paired: one random draw among same-cycle pairs passing universe+safety, per Momentum entry", "baseline_seed": 20261119, "changed_vs_v1": "min_signals 2 -> 1 (only change); execution as v3", "discovery": "LiveFeed: DexScreener profiles + boosts latest/top, GeckoTerminal new/trending (discovery only, never a signal)", "entry_parts": 2, "exit_fill": "only a passing sell simulation at size; FAIL -> $0 imputed; UNKNOWN -> retry next cycle", "fills": "jupiter quote at size + net fee", "max_age_s": 21600, "min_age_s": 0, "min_signals": 1, "net_fee_usd": 0.02, "position_usd": 50.0, "stale_data_s": 120, "start_balance": 250.0} resumed=True (PAPER ONLY)
+2026-11-28 19:58:52 FILTERED XRP1000 (pump.fun) mint=BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump signals=VOL_SPIKE reason: liquidity $17,507 < $40,000
+2026-11-28 19:59:52 FILTERED Mooncat (pump.fun) mint=DBXGbLxHTLEmwnZemdQ2rXVaJ88gpWSWPtMt4dQtcErc signals=VOL_SPIKE+BUY_RATIO reason: liquidity $28,988 < $40,000
+2026-11-28 19:59:52 FILTERED ISLAND (meteora) mint=4BvpQPv25xFvHftgWW5fpVvZibYufo26NUsQniMxm1Sz signals=VOL_SPIKE reason: liquidity $1,686 < $40,000
+2026-11-28 20:05:18 FILTERED risk (meteora) mint=4WkAU97xfzTHtGt3YvNa6v1ACs4qSKgNyFFzcM9fex7G signals=VOL_SPIKE reason: holders None < 300
+2026-11-28 20:08:18 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:08:48 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:09:18 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:09:48 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:10:18 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:10:48 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:11:18 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:11:48 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:12:18 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:12:48 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:13:18 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:13:48 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:14:18 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:14:48 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:15:18 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:15:48 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:16:18 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:16:48 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:17:18 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:17:48 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:18:18 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:18:48 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:19:18 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:19:48 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:20:18 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:20:48 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:21:18 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:21:48 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:22:18 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:22:48 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:23:18 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:23:48 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:24:18 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:24:48 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:25:18 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:25:48 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:26:18 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:26:48 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:27:18 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:27:48 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:28:18 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:28:48 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:29:18 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:29:48 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:30:18 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:30:48 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:31:18 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:31:48 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:32:18 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:32:48 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:33:18 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:33:48 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:34:18 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:34:48 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:35:18 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:35:48 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:36:18 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:36:48 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:37:18 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:38:00 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:38:30 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:39:00 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:39:45 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:40:15 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:40:45 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:41:15 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:41:45 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:42:15 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:42:45 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:43:15 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:43:45 SKIPPED  nelson (pump.fun) mint=ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump signals=HOLDER_GROWTH reason: max 2 open positions
+2026-11-28 20:43:45 FILTERED KLM (pump.fun) mint=4m8mTfKBnoLv4nYzAGaghGzYw1cpEz1LxXe79K2Ti4Tn signals=VOL_SPIKE reason: liquidity $17,741 < $40,000
+2026-11-28 20:43:45 FILTERED KLM (meteora) mint=BpA7SSsqVFLayC28qk7AGCohHgeEX3dcZtm8QyvTpVdy signals=VOL_SPIKE reason: liquidity $20 < $40,000
+2026-11-28 20:44:45 FILTERED nelson (pump.fun) mint=91mhcHvPXZDGrsaA6jtyTw8yFkKwVGxFxcb3BYfsBsLe signals=VOL_SPIKE+BUY_RATIO reason: liquidity $16,424 < $40,000
+2026-11-28 20:44:45 FILTERED STEADY (meteora) mint=7VHPed9FVVGqdJkYRWVTu18SYSGijJWnN5TWkAesgREU signals=VOL_SPIKE reason: liquidity $2,661 < $40,000
+2026-11-28 20:45:15 FILTERED Charm (pump.fun) mint=EjRPomZvdVPkUvsy6yAVqKRBRhx9X5N5kVAex52j8u7j signals=BUY_RATIO reason: liquidity $11,426 < $40,000
+2026-11-28 20:45:15 FILTERED XBT (meteoradbc) mint=4bLScJQCMzgPrg3GkHxURQq8DGLqSnkBzY5S7Lym8GEj signals=BUY_RATIO reason: liquidity UNKNOWN (source gives none)
+2026-11-28 20:49:45 FILTERED CS16 (pump.fun) mint=PwHLtUjn3bkTyq53AcVjrsxnoQHUjXgoivXptNrpump signals=VOL_SPIKE+BUY_RATIO reason: liquidity $12,050 < $40,000
+2026-11-28 20:52:45 FILTERED offer (pump.fun) mint=B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump signals=BUY_RATIO reason: liquidity $15,599 < $40,000
+2026-11-28 20:53:45 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:54:15 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:54:45 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:55:15 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:55:45 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:56:15 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:56:45 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:57:15 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:57:45 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:58:15 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:58:45 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:59:15 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 20:59:45 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:00:15 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:00:45 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:01:15 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:01:45 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:02:15 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:02:45 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:03:31 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:04:01 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:04:31 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:05:01 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:05:31 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:06:01 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:06:31 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:07:01 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:07:31 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:08:01 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:08:31 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:09:01 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:09:31 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:10:01 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:10:31 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:11:01 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:11:31 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:12:01 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:12:31 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:13:01 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:13:31 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:14:01 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:14:31 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:15:01 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:15:31 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:16:01 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:16:31 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:17:01 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:17:31 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:18:01 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:18:31 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:19:01 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:19:31 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:20:01 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:20:31 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:21:01 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:21:31 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:22:01 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:22:31 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:23:01 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:23:41 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:24:11 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:24:41 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:25:11 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:25:41 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:26:11 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:26:41 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:27:11 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:27:41 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:28:11 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:28:41 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:29:11 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:29:41 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:30:11 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:30:41 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:31:11 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:31:41 FILTERED KARENBENCH (pump.fun) mint=HanJwi45uxYPq2dARSnoxyjFaXyWWDh2BLnLfWGYjrRm signals=VOL_SPIKE reason: liquidity $16,965 < $40,000
+2026-11-28 21:31:41 FILTERED 𝕏 (pump.fun) mint=Dti82PayQDEsYD35BYieXPLYzEVvjAnmaikmyzaKpump signals=VOL_SPIKE reason: liquidity $13,484 < $40,000
+2026-11-28 21:31:41 FILTERED KarenBench (meteora) mint=J4SCfge5TnnPNfs2aHeRxtFzrN1Aat1pJ8F91Wp9TzTx signals=VOL_SPIKE reason: liquidity $15,467 < $40,000
+2026-11-28 21:32:11 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:32:41 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:33:11 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:33:41 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:34:11 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:34:41 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:35:11 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:35:41 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:36:11 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:36:41 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 21:37:11 FILTERED KarenBench (pump.fun) mint=gXMEUQkbWFT8wmnP7VL4E9BmJQqpTDzXWkmHbj1yHEA signals=VOL_SPIKE+BUY_RATIO reason: liquidity $12,374 < $40,000
+2026-11-28 21:37:11 FILTERED REVERSE (meteora) mint=3FhUAQHCU3Rz7HP5VhounniqCtxssP9SBqYCamQEqccm signals=VOL_SPIKE+BUY_RATIO reason: liquidity $3,764 < $40,000
+2026-11-28 21:37:11 FILTERED nelson (pump.fun) mint=GsL7U8YEcFJE2NrQ5mAALjuUm3giPk71WraLAuBCpump signals=VOL_SPIKE reason: liquidity $1,390 < $40,000
+2026-11-28 21:37:11 FILTERED BUZZ (pump.fun) mint=C6pZVzryX2ryJjBewypsw9dbdmAMJeTLFqDE5HwApump signals=VOL_SPIKE reason: liquidity $2,276 < $40,000
+2026-11-28 21:37:11 FILTERED SuperELON (pump.fun) mint=3azuEsXKAUnZZUY9GczGaujXSgktwtaMhpw4cowdAkDW signals=VOL_SPIKE reason: holders None < 300
+2026-11-28 21:38:11 FILTERED SpaceXCoin (meteora) mint=2iMsNx77Em6m8NTZFiVKeycSXn43f4Z7wSScH1D3iqMy signals=VOL_SPIKE reason: holders 185 < 300
+2026-11-28 21:38:11 FILTERED KarenBench (meteora) mint=F2iodFZ4G2uWe9jpZ9meEvkpn9iWGQT3SZmBbEjETpZq signals=VOL_SPIKE reason: liquidity $27,493 < $40,000
+2026-11-28 21:40:11 FILTERED Huss (pump.fun) mint=5rjpktjAozyM1vZw1mrnKrXKCAAUau4wbQbvRHAFaKfk signals=VOL_SPIKE reason: liquidity $12,617 < $40,000
+2026-11-28 21:41:11 FILTERED ELON (pump.fun) mint=DN9tppvvTFWHRdAHCmRPE7mUhQqV2i7snjVQt9Rkpump signals=VOL_SPIKE reason: liquidity $3,115 < $40,000
+2026-11-28 21:42:11 FILTERED RESPAWN (meteoradbc) mint=47P6Y81cVuCQFYguHHrjMyVpHufkmTTTyuKxaPB5EC1E signals=VOL_SPIKE reason: liquidity UNKNOWN (source gives none)
+2026-11-28 21:42:11 SKIPPED  SuperELON (pump.fun) mint=3azuEsXKAUnZZUY9GczGaujXSgktwtaMhpw4cowdAkDW signals=VOL_SPIKE reason: max 2 open positions
+2026-11-28 21:43:11 FILTERED SpaceX (pump.fun) mint=hAmswnT9EBzM7tk6mWMoLn1dUf7MDGHV1zUQG7CSg3P signals=VOL_SPIKE reason: liquidity $11,356 < $40,000
+2026-11-28 21:43:11 FILTERED KarenBench (meteora) mint=8togaJiDDtSFCcmbQB7KfCVscYwxmfBZRU5gT37DHEvG signals=VOL_SPIKE reason: LP unlocked/unknown
+2026-11-28 21:45:11 FILTERED NYX (pump.fun) mint=8GtGDshohaYFsUaZGeVAS2i7Zgm3W537DrGtoVAbVM6u signals=BUY_RATIO reason: liquidity UNKNOWN (source gives none)
+2026-11-28 21:48:11 FILTERED KarenBench (pump.fun) mint=3eXrJvjGUdDbyKUPfyzJ3opHNznPo8Vt9c4MdBV6xetL signals=VOL_SPIKE+BUY_RATIO reason: liquidity $13,811 < $40,000
+2026-11-28 21:48:11 FILTERED KarenBench (meteora) mint=8togaJiDDtSFCcmbQB7KfCVscYwxmfBZRU5gT37DHEvG signals=VOL_SPIKE reason: liquidity $4 < $40,000
+2026-11-28 21:49:11 FILTERED LOKI (pump.fun) mint=E3271Le2YAzDK5ZyHwSwhg7gsrsGBL9LoUmZH7Cipump signals=VOL_SPIKE reason: liquidity $6,722 < $40,000
+2026-11-28 21:50:11 FILTERED JIFFPOM (pump.fun) mint=2q8rC13SDcA3rcXHw5CoNux3bAMa5k7fje2JpZ8Ppump signals=BUY_RATIO reason: liquidity $36,019 < $40,000
+2026-11-28 21:50:41 FILTERED JIFFPOM (pump.fun) mint=2q8rC13SDcA3rcXHw5CoNux3bAMa5k7fje2JpZ8Ppump signals=BUY_RATIO reason: holders None < 300
+2026-11-28 21:53:11 FILTERED KarenBench (pump.fun) mint=Eb8XeY1LgLCS5jsczXK6bpCmZFisa9VtUKnHJh6bpump signals=VOL_SPIKE+BUY_RATIO reason: liquidity $23,815 < $40,000
+2026-11-28 21:59:11 FILTERED RAMJOY (pump.fun) mint=CdnVdxJAgFFJd4PeQShokWZycnwWC4B1Visu3x7Bpump signals=VOL_SPIKE+BUY_RATIO reason: 5m volume $13,595 < $25,000
+2026-11-28 22:01:41 FILTERED RAMJOY (pump.fun) mint=CdnVdxJAgFFJd4PeQShokWZycnwWC4B1Visu3x7Bpump signals=VOL_SPIKE+BUY_RATIO reason: holders None < 300
+2026-11-28 22:03:41 SKIPPED  JIFFPOM (pump.fun) mint=2q8rC13SDcA3rcXHw5CoNux3bAMa5k7fje2JpZ8Ppump signals=BUY_RATIO reason: max 2 open positions
+2026-11-28 22:05:11 FILTERED nelson (pump.fun) mint=8ubt73vtiPS5WCo5UUztcAfdWs6aEyRo17EL3tfF5jX6 signals=VOL_SPIKE+BUY_RATIO reason: liquidity $29,426 < $40,000
+2026-11-28 22:07:11 FILTERED ISLAND (pump.fun) mint=EQ4WZChkaX6sH7aNyitSnK1nZ9YsAxeeEjrzHZ2Ppump signals=VOL_SPIKE reason: liquidity $2,703 < $40,000
+2026-11-28 22:10:11 SKIPPED  KarenBench (pump.fun) mint=6hwxNVeQkvVofATvEZtuMkV8tG5cjUx2z9ffg5rQyh9j signals=HOLDER_GROWTH reason: max 2 open positions
+2026-11-28 22:10:11 FILTERED MoonBoy (pump.fun) mint=7jygq4jQ84WddwYFz6WKvwNTr1XS2wGqzZBzLk8aaER signals=VOL_SPIKE reason: holders 80 < 300
+2026-11-28 22:14:11 FILTERED NIHATO (pump.fun) mint=4gYMYuDMEpTr9X29ghhAubRUK2DJ3sx66c1G97b6pump signals=VOL_SPIKE reason: liquidity $1,872 < $40,000
+2026-11-28 22:15:11 FILTERED MI (pump.fun) mint=9mzd8ozjxXu9ApNoQaSbAXWcRJB7rGpaD9LLMdo5Pn2c signals=VOL_SPIKE reason: liquidity $1,669 < $40,000
+2026-11-28 22:17:41 FILTERED NELSON (pump.fun) mint=8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump signals=BUY_RATIO reason: liquidity $5,987 < $40,000
+2026-11-28 22:17:41 FILTERED CASHTOAD (raydium) mint=2frhWzyAEYkXWbFSvnj3iXqdFh82pzvJBKD9ZfaSuU46 signals=VOL_SPIKE reason: liquidity $2 < $40,000
+2026-11-28 22:19:11 FILTERED KarenBench (pump.fun) mint=6R7BjWkLp9q8u3oftvLin8b99EjsmdaX798vUdpXEkAR signals=BUY_RATIO reason: liquidity $17,600 < $40,000
+2026-11-28 22:20:41 FILTERED DEBTCAT (pump.fun) mint=2ZGCn7KQPufeWnFtTpoVpAsP2BPgheNKPzmubzgJpump signals=VOL_SPIKE reason: liquidity $1,466 < $40,000
+2026-11-28 22:22:11 FILTERED Chance (pump.fun) mint=BZw7gVLsgoDDdwiNyeHz4TBHTuFDJznbuVRTjmr4pump signals=VOL_SPIKE reason: liquidity $6,855 < $40,000
+2026-11-28 22:25:11 FILTERED NEX Ai (pump.fun) mint=98dg3AAxad741y8o1tPz7THcz1o2XF9i4d8GKhMpEysD signals=VOL_SPIKE+BUY_RATIO reason: liquidity $28,924 < $40,000
+2026-11-28 22:25:11 FILTERED DEG (pump.fun) mint=6mD63ztRTgyKa5fT9bNJJqVVWp1p6YkE6eSwuxZaPjiR signals=VOL_SPIKE reason: liquidity $17,464 < $40,000
+2026-11-28 22:25:11 FILTERED KAREN (meteora) mint=9L8pH939cVvsXinvY4Q7JTaq2qqYCUqemiUoBQgjH52a signals=VOL_SPIKE reason: liquidity $2,129 < $40,000
+2026-11-28 22:25:11 FILTERED UTANG (meteora) mint=D9SCMDJmcgLUA1gPyqKTtmp8HnkJMPeqyf4xRLLuePvT signals=VOL_SPIKE reason: liquidity $2,216 < $40,000
+2026-11-28 22:25:11 FILTERED Huss (pump.fun) mint=2Gz3Tvv3ZWnFTm9jK91jraweZP6J66ZzBm3wuFqqrQog signals=VOL_SPIKE reason: liquidity $12,186 < $40,000
+2026-11-28 22:28:11 FILTERED DEFISH (pump.fun) mint=4dDoZQQfzgL32zMX6cpm5phEb8mnQJev813hpjBnpump signals=VOL_SPIKE reason: liquidity $1,451 < $40,000
+2026-11-28 22:30:11 FILTERED OFFICIAL (meteora) mint=5yot2EeScKKC1mCdqoYsi4ErNkx4Hk2nWbiXrsnc214s signals=VOL_SPIKE+BUY_RATIO reason: holders None < 300
+2026-11-28 22:30:11 FILTERED GORP (pump.fun) mint=sp9nFfBdsMHxFgeaH1m179mHGXhuJ9gq3V1NZ8hAwcm signals=VOL_SPIKE+BUY_RATIO reason: liquidity $31,743 < $40,000
+2026-11-28 22:30:11 FILTERED Bagwork (pump.fun) mint=6RYvBPsLQt8Jos6mmPbBeFx692yq5pPfSoJmHTBtpump signals=VOL_SPIKE reason: liquidity $244 < $40,000
+2026-11-28 22:33:11 FILTERED SLOPMAS (pump.fun) mint=9ZGayXpPp6RwN9g9k7x54Upv7kA6sXpmfoXurw3ipump signals=VOL_SPIKE reason: liquidity $1,342 < $40,000
+2026-11-28 22:34:41 FILTERED OFFICIAL (meteora) mint=5yot2EeScKKC1mCdqoYsi4ErNkx4Hk2nWbiXrsnc214s signals=VOL_SPIKE+BUY_RATIO reason: LP unlocked/unknown
+2026-11-28 22:36:11 FILTERED TRUMPED (pump.fun) mint=7RJgHLivMAYxXkYnwchYSy6fMTgrZEYDhFSxMVYkpump signals=VOL_SPIKE reason: liquidity $1,404 < $40,000
+2026-11-28 22:36:11 FILTERED SOLMAN (pump.fun) mint=Be1PhoSeBzJguBvGvQpJhGN986VsqnLYBHBvk33Dpump signals=VOL_SPIKE reason: liquidity $9,281 < $40,000
+2026-11-28 22:36:11 FILTERED ROPE (meteora) mint=2cRkzU8r3KNpBVnM8BTBnjsDsCPLVzMPxuKnrBr1Yx9Q signals=VOL_SPIKE reason: liquidity $17,276 < $40,000
+2026-11-28 22:40:11 FILTERED KarenBench (pump.fun) mint=6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump signals=VOL_SPIKE+BUY_RATIO reason: holders 79 < 300
+2026-11-28 22:40:11 FILTERED mihao (pump.fun) mint=CN3mdDAXagjibWgS5RrouZGKR7NbbdgGAKzr7S7MbS6T signals=VOL_SPIKE+BUY_RATIO reason: liquidity $30,650 < $40,000
+2026-11-28 22:40:11 FILTERED KarenBench (pump.fun) mint=7ANMUA6V6US9UnJguguGJfnAiTCJQcwLaJNJP58Upump signals=VOL_SPIKE reason: liquidity $35,890 < $40,000
+2026-11-28 22:45:11 SKIPPED  KarenBench (pump.fun) mint=6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump signals=BUY_RATIO reason: max 2 open positions
+2026-11-28 22:46:41 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 22:47:11 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 22:47:41 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 22:48:11 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 22:48:41 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 22:49:11 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 22:49:41 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 22:50:11 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 22:50:41 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 22:51:11 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 22:51:41 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 22:52:11 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 22:52:41 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 22:53:11 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 22:53:41 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 22:54:11 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 22:54:41 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 22:55:11 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 22:55:41 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 22:56:11 FILTERED ccat (pump.fun) mint=5pt4SFcwDYhyzidkas47vJES67H1y4ezCej3akYc5yqs signals=VOL_SPIKE+BUY_RATIO reason: liquidity $32,794 < $40,000
+2026-11-28 22:56:41 FILTERED nelson (pump.fun) mint=ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump signals=BUY_RATIO reason: liquidity $39,733 < $40,000
+2026-11-28 22:57:11 FILTERED KarenBench (pump.fun) mint=4kfjiozjBVrj3emFHG2C24jDND8HSZ4iN3fSR6d5pump signals=BUY_RATIO reason: liquidity $10,240 < $40,000
+2026-11-28 22:59:41 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 23:00:11 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 23:00:41 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 23:01:11 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 23:01:41 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 23:02:11 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 23:02:41 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 23:03:11 FILTERED peepmas (pump.fun) mint=CkvcCtqwtEL1h98d78X3C1pqGAwPjQyrYBV7Kauopump signals=VOL_SPIKE reason: liquidity $85 < $40,000
+2026-11-28 23:04:11 FILTERED KARENBENCH (pump.fun) mint=37Pi4PnjRvw38uBDvuQDwuKaT7ibrxzWpLHfLF7cpump signals=VOL_SPIKE reason: liquidity $1,570 < $40,000
+2026-11-28 23:04:11 FILTERED 23/5ers (pump.fun) mint=3k33y8tNE9We85deKy9SmZvWGdk72amUKdUEoHyEpump signals=VOL_SPIKE reason: liquidity $11,617 < $40,000
+2026-11-28 23:06:11 FILTERED Deg (pump.fun) mint=28JEYp237tJEK1EbJsKapBEWJ7CVy9VDEWqwH1bapump signals=VOL_SPIKE reason: liquidity $13,694 < $40,000
+2026-11-28 23:11:41 FILTERED ZK6900 (pump.fun) mint=CQpb2WSz3GiS3geRyxukRrE1DyxxV8XBFwCaWuNwpump signals=VOL_SPIKE reason: liquidity $1,947 < $40,000
+2026-11-28 23:13:11 FILTERED DEG (pump.fun) mint=Ei2vLubKLaihRuAqUHsfd3pQAUkwogwAmviTfcKKAmQv signals=VOL_SPIKE reason: liquidity $16,069 < $40,000
+2026-11-28 23:17:11 FILTERED OBAMA (pump.fun) mint=3v8fWxnfyeFQSNW5sxfRwbXfCw3773UuKSoNBpTfpump signals=VOL_SPIKE reason: liquidity $1,718 < $40,000
+2026-11-28 23:18:11 FILTERED NEX Ai (pump.fun) mint=GanWFXoTN4s9zd344dRp5uPefwwKKwjNoALvPbSL1mZZ signals=VOL_SPIKE+BUY_RATIO reason: liquidity $29,555 < $40,000
+2026-11-28 23:20:51 FILTERED KarenBench (pump.fun) mint=6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump signals=BUY_RATIO reason: 5m volume $14,498 < $25,000
+2026-11-28 23:22:57 FILTERED SpaceXCoin (pump.fun) mint=89NQD8mYN7XYStS4eQPtvWTrAZcb3Vw6PWZBC7MRdHMn signals=VOL_SPIKE+BUY_RATIO reason: liquidity $31,661 < $40,000
+2026-11-28 23:22:57 FILTERED FORTNITE2 (pump.fun) mint=93bVouE3fMrFbVrLa2iTjaVMjh8u4J5MWkgUQdZoLTXK signals=VOL_SPIKE reason: liquidity $15,673 < $40,000
+2026-11-28 23:26:12 FILTERED KarenBench (pump.fun) mint=9KUZJLWYKmRHpt48auVswqHgscCKmQDhwXBJEFGwpump signals=VOL_SPIKE reason: liquidity $52 < $40,000
+2026-11-28 23:26:12 FILTERED NWO (pump.fun) mint=fz4TjLRCLStGixFzqNqZqwimvCYzZW2yqXxQfhRpump signals=BUY_RATIO reason: liquidity $19,267 < $40,000
+2026-11-28 23:28:12 FILTERED Fortnite2 (pump.fun) mint=6RPwW2vZGDnNExNjtrM3ZwV7WQgDiWvdcEPWzxvFbonk signals=VOL_SPIKE+BUY_RATIO reason: liquidity $24,086 < $40,000
+2026-11-28 23:28:12 FILTERED KarenBench (meteora) mint=JDLo1xjcLZ1qWR6rYsH3W49aTLdueA8drRm6dmXWFxQo signals=VOL_SPIKE reason: liquidity $3,206 < $40,000
+2026-11-28 23:28:12 FILTERED Fortnite2 (meteora) mint=BoDgYL6eW2ntmneEkTzwEDKEZsE9ry3HDBCS9TFGp4V5 signals=VOL_SPIKE reason: liquidity $17,322 < $40,000
+2026-11-28 23:30:12 FILTERED QUANT (pump.fun) mint=7iTmo8wJZdUKqCixBhThWszTju98NNyyqaYBv5jbpump signals=VOL_SPIKE reason: liquidity $8,751 < $40,000
+2026-11-28 23:32:26 FILTERED Fortnite2 (meteora) mint=BoDgYL6eW2ntmneEkTzwEDKEZsE9ry3HDBCS9TFGp4V5 signals=VOL_SPIKE reason: holders None < 300
+2026-11-28 23:33:26 FILTERED CLAUDIO (pump.fun) mint=AmtZAoGaLSjAKnAqfBQrMxuHEz3JpJQdZ5nzQD9Dpump signals=VOL_SPIKE reason: liquidity $1,471 < $40,000
+2026-11-28 23:33:26 FILTERED tremps (pump.fun) mint=9VkYJFkYxh8fgf7y9yA4jZ4y9WTYXTRHyzhJGmySpump signals=VOL_SPIKE reason: liquidity $1,420 < $40,000
+2026-11-28 23:33:26 FILTERED SIS (pump.fun) mint=ZeWQZaZgYu6J89QgDisoyUvkPYKbsSSTYkbGWxcpump signals=BUY_RATIO reason: holders None < 300
+2026-11-28 23:35:26 FILTERED Snowball (pump.fun) mint=BkPJtgj19dNCq5MNzabkz27bHxZahjy3yKyGJk1UFfWn signals=VOL_SPIKE+BUY_RATIO reason: liquidity $30,970 < $40,000
+2026-11-28 23:36:26 FILTERED SLAB (pump.fun) mint=HLBmCeQtLXomAzb8FXF4s2hKqNN39Rj5dA7TLfLLpump signals=VOL_SPIKE reason: liquidity $113 < $40,000
+2026-11-28 23:39:26 FILTERED CEO (meteora) mint=8N4Di5t2SkfoHXoCUgvVpvme1bWyzr8zyKb21Amk9CPQ signals=VOL_SPIKE reason: liquidity $2,633 < $40,000
+2026-11-28 23:40:26 FILTERED KLM (pump.fun) mint=857vZAY67kchWkHgAz3usmVgpnYycMuHHDApNcb4pump signals=VOL_SPIKE reason: liquidity $1,471 < $40,000
+2026-11-28 23:41:26 FILTERED alidade (pump.fun) mint=GMazirEF2qizHL3CfwvoLtVuodG66pX44AZRLDetpump signals=BUY_RATIO reason: liquidity $9,700 < $40,000
+2026-11-28 23:42:26 FILTERED QUANT (meteora) mint=8sh3A7WqR5GDWUemyE6ruF4LuSjSwC72HiJUBfSghqrU signals=VOL_SPIKE reason: liquidity $17,582 < $40,000
+2026-11-28 23:44:35 FILTERED Fortnite 2 (pump.fun) mint=DD9hoSGDT1zaHtjM4o3h8FEZWBjy7Qxw3p8DkNfSRizT signals=VOL_SPIKE+BUY_RATIO reason: liquidity $16,233 < $40,000
+2026-11-28 23:44:35 FILTERED CATE (pump.fun) mint=EjokGiZfuJiJXQL4xcwNXYsnp4BfWFvWtam3gPetpump signals=VOL_SPIKE reason: liquidity $11,698 < $40,000
+2026-11-28 23:46:35 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 23:47:05 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 23:47:35 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 23:48:05 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 23:48:35 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 23:49:05 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 23:49:35 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 23:50:05 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 23:50:35 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 23:51:05 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 23:51:35 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 23:52:05 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 23:52:35 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 23:53:05 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 23:53:35 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 23:54:05 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 23:54:35 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 23:55:05 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 23:55:35 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 23:56:05 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 23:56:35 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 23:57:05 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 23:57:35 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 23:58:05 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 23:58:35 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 23:59:05 ERROR    ZeroDivisionError('float division by zero')
+2026-11-28 23:59:35 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:00:05 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:00:35 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:01:05 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:01:42 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:02:12 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:02:42 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:03:12 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:03:42 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:04:12 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:04:42 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:05:12 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:05:42 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:06:12 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:06:42 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:07:12 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:07:42 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:08:12 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:08:42 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:09:12 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:09:42 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:10:12 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:10:42 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:11:12 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:11:42 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:12:12 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:12:42 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:13:12 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:13:42 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:14:12 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:14:42 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:15:12 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:15:42 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:16:12 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:16:42 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:17:12 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:17:42 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:18:12 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:18:42 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:19:12 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:19:42 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:20:12 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:20:42 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:21:12 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:21:42 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:22:12 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:22:42 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:23:12 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:23:42 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:24:12 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:24:42 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:25:12 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:25:42 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:26:12 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:26:42 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:27:12 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:27:42 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:28:12 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:28:42 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:29:12 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:29:42 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:30:12 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:30:42 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:31:12 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:31:42 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:32:12 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:32:42 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:33:12 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:33:42 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:34:12 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:34:42 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:35:12 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:35:42 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:36:12 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:36:42 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:37:12 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:37:42 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:38:12 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:38:42 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:39:12 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:39:42 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:40:12 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:40:42 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:41:12 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:41:42 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:42:12 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:42:42 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:43:12 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:43:42 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:44:12 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:44:42 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:45:12 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:45:42 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:46:12 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:46:42 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:47:12 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:47:42 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:48:12 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:48:42 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:49:12 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:49:42 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:50:12 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:50:42 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:51:12 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:51:42 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:52:12 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:52:42 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:53:12 ERROR    ZeroDivisionError('float division by zero')
+2026-11-29 00:53:42 FILTERED BTCButt (pump.fun) mint=F4aessL1aFAuVSjbH9PcmKB9t8H1FJeS6xQmznF1pump signals=BUY_RATIO reason: holders None < 300
+2026-11-29 00:53:42 FILTERED RIZZMAS3 (pump.fun) mint=ComfKQuDpaN9Parwj6q8vUTptzYCJhDLvLCUjCArpump signals=VOL_SPIKE reason: liquidity $7,925 < $40,000
+2026-11-29 00:53:42 FILTERED twizzy (pump.fun) mint=5MMjWXUunevwcrrgRpoT1m9S6MFx4jVo335GaqWYpump signals=VOL_SPIKE reason: liquidity $6,453 < $40,000
+2026-11-29 00:54:12 SKIPPED  Fortnite2 (pump.fun) mint=Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw signals=HOLDER_GROWTH reason: max 2 open positions
+2026-11-29 00:54:42 FILTERED BTCButt (pump.fun) mint=F4aessL1aFAuVSjbH9PcmKB9t8H1FJeS6xQmznF1pump signals=BUY_RATIO reason: 5m volume $14,424 < $25,000
+2026-11-29 00:54:42 FILTERED JINGWA (pump.fun) mint=FjpLstJFiXFixqBp28wWYeRz5Pg236c3bEHsehiud8mx signals=VOL_SPIKE reason: holders None < 300
+2026-11-29 00:54:42 FILTERED GRINCH (meteora) mint=GJ4PT3eFoPK3iz2ZHErti79A1dq1VCz9J31W2U5HViuV signals=VOL_SPIKE reason: liquidity $2,140 < $40,000
+2026-11-29 00:58:42 FILTERED KarenBench (pump.fun) mint=38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump signals=BUY_RATIO reason: liquidity $11,254 < $40,000
+2026-11-29 00:59:42 FILTERED twizzy (meteora) mint=Gg6EN7zc4eoG7PRMkWqHuiQYDCqHAnuNiWiZRGAikhEs signals=VOL_SPIKE reason: liquidity $29,334 < $40,000
+2026-11-29 01:03:42 EXIT_DEFERRED COCKROACH mint=Ex4qQDnV7LXeLFymQZZebrohCn3dxqr9NXDYxavfLoat HARD_STOP: SELL_SIMULATION=UNKNOWN cat=NO_HOLDER stage=holder lookup (no public holder with >= 961,846 tokens) tokens=961,846 price=7.75e-06; retried next cycle, no fill
+2026-11-29 01:04:42 FILTERED Yepi (meteora) mint=D2gdrNtJFZS8FnQuKZkjtDq1YCcAkymDCVSg4gPHP3HR signals=VOL_SPIKE+BUY_RATIO reason: holders None < 300
+2026-11-29 01:04:42 FILTERED YEPI (pump.fun) mint=2cYvL1dNLcde2KEtjLQbCMdQncPPpdkr4SxueKHiwv5J signals=VOL_SPIKE reason: liquidity $0 < $40,000
+2026-11-29 01:05:42 FILTERED Duckcat (pump.fun) mint=2YyX2Nk2RbK6uBsAmgBBriJnH17xFz43i3VBQMLdu7Yq signals=VOL_SPIKE+BUY_RATIO reason: liquidity $29,913 < $40,000
+2026-11-29 01:06:12 STALE    COCKROACH mint=Ex4qQDnV7LXeLFymQZZebrohCn3dxqr9NXDYxavfLoat: market data 123s old; no exit decision on it, position kept until fresh data
+2026-11-29 01:06:42 FILTERED MEMEDEX (pump.fun) mint=G9P6eJFK9FXgfEVkzJYUr5yERq13USyoqKPdp4HDpump signals=BUY_RATIO reason: liquidity $3,110 < $40,000
+2026-11-29 01:08:42 FILTERED Yepi (meteora) mint=D2gdrNtJFZS8FnQuKZkjtDq1YCcAkymDCVSg4gPHP3HR signals=BUY_RATIO reason: liquidity $2 < $40,000
+2026-11-29 01:09:42 FILTERED titter (pump.fun) mint=HxXxghqMFeT1Sy9NNFjSeq9d9TvkxkQqWd5KGwDSpump signals=VOL_SPIKE reason: liquidity $1,421 < $40,000
+2026-11-29 01:11:44 FILTERED SIS (pump.fun) mint=ZeWQZaZgYu6J89QgDisoyUvkPYKbsSSTYkbGWxcpump signals=BUY_RATIO reason: 5m volume $20,125 < $25,000
+2026-11-29 01:12:14 FILTERED twizzy (meteora) mint=Gg6EN7zc4eoG7PRMkWqHuiQYDCqHAnuNiWiZRGAikhEs signals=BUY_RATIO reason: LP unlocked/unknown
+2026-11-29 01:13:14 FILTERED HALO (pump.fun) mint=DLE9poGg9PDrSbVELY6ujacG1YDf5dMt21YqdpDBoVEK signals=BUY_RATIO reason: liquidity $9,424 < $40,000
+2026-11-29 01:13:44 FILTERED WLFI (pump.fun) mint=EQpQ4fLVJcGqZXnH9W1Npe3qNH6MxfrZvHvDZHhJKkjH signals=VOL_SPIKE+BUY_RATIO reason: liquidity $30,019 < $40,000
+2026-11-29 01:13:44 SKIPPED  GTAVI (pump.fun) mint=gyQB5vrfmDuhjH1xygPY4x6NNM5vxQBNFuJTJps4Jw9 signals=VOL_SPIKE reason: max 2 open positions
+2026-11-29 01:14:44 FILTERED crypto (pump.fun) mint=Fr6CNuDpseXzX88uXbJeydgAd5PYb8BaQMbwmHVSYSsE signals=VOL_SPIKE+BUY_RATIO reason: liquidity $12,971 < $40,000
+2026-11-29 01:17:14 FILTERED solana (pump.fun) mint=5bSuPEktaNmXu2hvxH73gasYsY5syipDQ14t5N1npump signals=VOL_SPIKE reason: liquidity $69 < $40,000
+2026-11-29 01:17:14 FILTERED BARTER (meteoradbc) mint=1ykdR9Qcv6Mrq8wgrWDx8QDfQFTh2SRAgYqxXZ9qcd signals=VOL_SPIKE reason: liquidity UNKNOWN (source gives none)
+2026-11-29 01:17:44 FILTERED TRENCHOPOLY (meteora) mint=7bpkyaTPocCczCGYRku57FGzia8aCjsKTEwvMuds8bsN signals=VOL_SPIKE reason: liquidity $1,291 < $40,000
+2026-11-29 01:18:44 FILTERED CRYPTO (pump.fun) mint=Gh4yY5ARqjtj2rLTkk9fpGyWjPZEYBoxKamx4xeJo5Us signals=VOL_SPIKE reason: liquidity $16,124 < $40,000
+2026-11-29 01:19:44 FILTERED AUMEME (pump.fun) mint=Hh59DcLYgMZA9y6Zrhzu9n58v9cTV4dgK6BVjWEFpump signals=VOL_SPIKE+BUY_RATIO reason: liquidity $2,001 < $40,000
+2026-11-29 01:20:44 FILTERED MoonDoge (pump.fun) mint=DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump signals=BUY_RATIO reason: 5m volume $6,770 < $25,000
+2026-11-29 01:21:44 SKIPPED  JINGWA (pump.fun) mint=FjpLstJFiXFixqBp28wWYeRz5Pg236c3bEHsehiud8mx signals=HOLDER_GROWTH reason: max 2 open positions
+2026-11-29 01:21:44 FILTERED fortnite2 (pump.fun) mint=9WX6FsC8DGCvGBn4GYwZuGR4cAGCZqYtpKopRBVxpump signals=BUY_RATIO reason: liquidity $22,187 < $40,000
+2026-11-29 01:23:44 FILTERED TRENCHOPOLY (pump.fun) mint=mono8Rz95yshT4FauhhPzgU2dy2zMrQ7xooG7ghgU3t signals=VOL_SPIKE reason: liquidity $6,990 < $40,000
+2026-11-29 01:24:44 FILTERED Fortnite2 (pump.fun) mint=9xuzzpTWvH7iDhKUoNNtGTmTxRehYKaEvn88M6EtpE1K signals=VOL_SPIKE+BUY_RATIO reason: liquidity $19,559 < $40,000
+2026-11-29 01:27:14 FILTERED crypto (pump.fun) mint=4ap6xNcyzZSUXNwiENFnACDqjZst5fCGKRtrexMcRckU signals=VOL_SPIKE reason: liquidity $9,842 < $40,000
+2026-11-29 01:27:44 FILTERED XRP (raydium) mint=43fmWBiEKmPFuu4LfWHSAxqEQ9z2LWXgZ5tQEvCz6Hnm signals=VOL_SPIKE reason: holders None < 300
+2026-11-29 01:29:44 FILTERED crypto (pump.fun) mint=PnistneNkhDanspHPghEUM54n7Tm2fmnvd1WYfWQvd8 signals=VOL_SPIKE+BUY_RATIO reason: liquidity $19,280 < $40,000
+2026-11-29 01:30:44 FILTERED crypto (pump.fun) mint=EmCp7V4Qj1Ymtr1neetQ6oeN2EFFn4rRjt2vnUt7DAgR signals=VOL_SPIKE+BUY_RATIO reason: liquidity $22,723 < $40,000
+2026-11-29 01:30:44 FILTERED XRP (raydium) mint=43fmWBiEKmPFuu4LfWHSAxqEQ9z2LWXgZ5tQEvCz6Hnm signals=BUY_RATIO reason: 5m volume $21 < $25,000
+2026-11-29 01:39:44 FILTERED CAPYTRADE (pump.fun) mint=5N9Be3PSuT1yRpwQxi71c2QbNFrQwjxhE9czfvm6P3dK signals=VOL_SPIKE reason: liquidity $15,505 < $40,000
+2026-11-29 01:40:44 FILTERED CONTROLLER (pump.fun) mint=Xq8EA8SAtt8JWVdZWjkcny6QuSzjfgE86r6hYu4pump signals=BUY_RATIO reason: liquidity $7,454 < $40,000
+2026-11-29 01:42:44 SKIPPED  GTAVI (pump.fun) mint=gyQB5vrfmDuhjH1xygPY4x6NNM5vxQBNFuJTJps4Jw9 signals=HOLDER_GROWTH reason: entries closed in the last minutes of the run
+2026-11-29 01:44:14 INFO     end cycles=685 open=2 closed=5 failed_exits=1 (open positions stay open; no sale is invented)
