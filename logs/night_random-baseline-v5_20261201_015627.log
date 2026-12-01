@@ -1,0 +1,176 @@
+2026-12-01 01:56:27 INFO     start balance=$250.00
+2026-12-01 01:56:27 INFO     strategy=random-baseline-v5 fingerprint=d9d4191e906de84d rules={"baseline": "paired: one random draw among same-cycle pairs passing universe+safety, per Momentum entry", "baseline_seed": 20261119, "changed_vs_v1": "min_signals 2 -> 1 (only change); execution as v3", "discovery": "LiveFeed: DexScreener profiles + boosts latest/top, GeckoTerminal new/trending (discovery only, never a signal)", "entry_parts": 2, "exit_fill": "only a passing sell simulation at size; FAIL -> $0 imputed; UNKNOWN -> retry next cycle", "fills": "jupiter quote at size + net fee", "max_age_s": 21600, "min_age_s": 0, "min_signals": 1, "net_fee_usd": 0.02, "position_usd": 50.0, "stale_data_s": 120, "start_balance": 250.0} resumed=True (PAPER ONLY)
+2026-12-01 01:56:27 FILTERED Foid (pump.fun) mint=2ch2ysLBLi2C4omSHiJxJ8XHq36AavUQcoqwaGNmpump signals=VOL_SPIKE reason: liquidity $14,715 < $40,000
+2026-12-01 01:56:27 FILTERED SOLMAN (pump.fun) mint=GypauPHXHwqFMp2RhPKBvTq9qqmYUbBXvUSmsXbgpump signals=VOL_SPIKE reason: liquidity $10,715 < $40,000
+2026-12-01 01:56:27 FILTERED FI (pump.fun) mint=MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump signals=BUY_RATIO reason: 5m volume $3,604 < $25,000
+2026-12-01 01:57:27 FILTERED Echo (pump.fun) mint=HZHJEp4PLYEruwTq2ZqEQKvG51cfvDf1UykMFX1dpump signals=BUY_RATIO reason: liquidity $10,133 < $40,000
+2026-12-01 01:57:27 FILTERED mayhem (pump.fun) mint=2XRxBjY48atSHYPBJLqZCCCxrxUh7PW9Up375W8apump signals=VOL_SPIKE reason: liquidity $4 < $40,000
+2026-12-01 02:00:57 FILTERED Trench (pump.fun) mint=BR3DMzUNh9nK1159pNTeNZofRmzEk6gv5z4V2Tkrpump signals=BUY_RATIO reason: liquidity $5,058 < $40,000
+2026-12-01 02:02:27 FILTERED der (pump.fun) mint=EhjFw3uP8jiB3iG8v8gdPDPDbRqp8HFPP38qsn1opump signals=VOL_SPIKE reason: liquidity $9,471 < $40,000
+2026-12-01 02:03:27 FILTERED CHICK (pump.fun) mint=AWXzZquddxmcM3hA6Nj3TvFYAwnPMuMuG2V2bwEypump signals=VOL_SPIKE reason: liquidity $6 < $40,000
+2026-12-01 02:05:27 FILTERED FIREBALL (pump.fun) mint=7vP5E7cemBPkYqs5A9d1dJSrJXiHM3wkyczWcXWsfire signals=BUY_RATIO reason: liquidity $4,676 < $40,000
+2026-12-01 02:06:27 FILTERED OPTIMUS (pump.fun) mint=Gc81C3BuCVEGJnKQb1F85cLsEiSFGXS9bCWnfV2GNzf9 signals=VOL_SPIKE reason: liquidity $3,942 < $40,000
+2026-12-01 02:09:27 FILTERED HEXDRG (pump.fun) mint=DnHGJ8qT6Fnga7VZtCiH22yUGVGDN9GUQBnT1YP4pump signals=VOL_SPIKE+BUY_RATIO reason: 5m volume $14,746 < $25,000
+2026-12-01 02:09:27 FILTERED GOOGLE (meteora) mint=8eWJXfRuBJ12zfV45NFt1qTAJFLsbcyVSMgx9HDopDyX signals=VOL_SPIKE reason: liquidity $10 < $40,000
+2026-12-01 02:10:57 FILTERED PORNHUB (meteora) mint=7pMha17W91vgpgEbae8v2XKTNsxc5iV84RSgfMpaXi4B signals=VOL_SPIKE reason: liquidity $10 < $40,000
+2026-12-01 02:12:27 SKIPPED  PEGE (pump.fun) mint=3SGauSDD9jduJyAnsCHk4x3ssE1DXRn8vFePCmhSpump signals=BUY_RATIO reason: entries closed in the last minutes of the run
+2026-12-01 02:14:27 FILTERED ELBOCA (pump.fun) mint=4NgxkTkpWMa6rztKpdRLGNsRBbNyxx12kn97MvPwpump signals=BUY_RATIO reason: liquidity $20,208 < $40,000
+2026-12-01 02:14:27 FILTERED MrBeast (pump.fun) mint=8zoWjRYfU36HTZA495couU7tSQUSrL8FaCnsefUgpump signals=VOL_SPIKE reason: liquidity $11,449 < $40,000
+2026-12-01 02:14:27 FILTERED LMSM (meteora) mint=Dnd9868U5t6ACVgh9eKqF22fe9HBKqAYtvTuTz9kbq26 signals=VOL_SPIKE reason: liquidity $6,591 < $40,000
+2026-12-01 02:15:27 FILTERED HEXDRG (pump.fun) mint=DnHGJ8qT6Fnga7VZtCiH22yUGVGDN9GUQBnT1YP4pump signals=BUY_RATIO reason: liquidity $0 < $40,000
+2026-12-01 02:17:27 FILTERED PEGE (pump.fun) mint=3SGauSDD9jduJyAnsCHk4x3ssE1DXRn8vFePCmhSpump signals=BUY_RATIO reason: liquidity $36,879 < $40,000
+2026-12-01 02:18:27 FILTERED PEGE (pump.fun) mint=3SGauSDD9jduJyAnsCHk4x3ssE1DXRn8vFePCmhSpump signals=BUY_RATIO reason: 5m volume $23,187 < $25,000
+2026-12-01 02:19:27 FILTERED Rockstar (pump.fun) mint=EUrBKFPGHySyBqznScZ9RsutbrjM4uEdsZ2qrGuTpump signals=VOL_SPIKE reason: liquidity $11,636 < $40,000
+2026-12-01 02:19:27 FILTERED WLFI (pump.fun) mint=GNCGinXbvUpdrqpF6PnbsMAsjGC2tZwvrZ5ggjfDpump signals=VOL_SPIKE reason: liquidity $13,712 < $40,000
+2026-12-01 02:19:27 FILTERED blunt (meteora) mint=DnH6bpFCrVimA5MYDpZoCAuzxkdrtSdtkrafbfHRj29i signals=VOL_SPIKE reason: liquidity $7,334 < $40,000
+2026-12-01 02:25:27 FILTERED Winston (fluxbeam) mint=5i4DeaWLtdaRi3zndw9sF2WM7Tn93QXEspW2FAs76fty signals=VOL_SPIKE+BUY_RATIO reason: 5m volume $629 < $25,000
+2026-12-01 02:25:27 FILTERED GROKTIMUS (pump.fun) mint=ApjDvQHuRTb8bVSC3THBzmgVFV9ThhBLbMCxBx8cpump signals=VOL_SPIKE reason: liquidity $12,020 < $40,000
+2026-12-01 02:25:27 FILTERED der (meteora) mint=H47ZwaaKgSeTFwLNeSFf7u6qhhk7L5mVkyD7xuyyHD6G signals=VOL_SPIKE reason: liquidity $2,254 < $40,000
+2026-12-01 02:29:27 FILTERED AoOni (pump.fun) mint=3k1xaPk4zB4gL4WPjfPuiGcjQwjqUnJ8grcnhRLQpump signals=VOL_SPIKE reason: liquidity $4 < $40,000
+2026-12-01 02:32:27 FILTERED Upcember (pump.fun) mint=6Sfv6ZyaZfp5MnaGVUjbB32s1rC7uVX8KdbsGehApump signals=VOL_SPIKE reason: liquidity $9,919 < $40,000
+2026-12-01 02:32:57 SKIPPED  LMSM (meteora) mint=Dnd9868U5t6ACVgh9eKqF22fe9HBKqAYtvTuTz9kbq26 signals=VOL_SPIKE reason: entries closed in the last minutes of the run
+2026-12-01 02:36:27 FILTERED CAGEPURSE (fluxbeam) mint=9fGwTVdagRAuaMuxEvn8NVpprJx3auJYKxvLkPZrCf4r signals=VOL_SPIKE reason: 5m volume $394 < $25,000
+2026-12-01 02:36:27 FILTERED LMSM (pump.fun) mint=GuguJwVu8AG3iCNoaP7XZtzh7wgyHXmGxv1gmqPN6ZuA signals=VOL_SPIKE reason: liquidity $13,575 < $40,000
+2026-12-01 02:41:27 FILTERED MONA (pump.fun) mint=HeqeCnb8N9gKUdFEYdRRBR95MjemFB6BUSMUfJB1VQZQ signals=VOL_SPIKE+BUY_RATIO reason: holders 231 < 300
+2026-12-01 02:46:27 SKIPPED  MONA (pump.fun) mint=HeqeCnb8N9gKUdFEYdRRBR95MjemFB6BUSMUfJB1VQZQ signals=VOL_SPIKE reason: entries closed in the last minutes of the run
+2026-12-01 02:47:27 FILTERED LMSM (meteora) mint=F8XKDprPr1uwyHHLW47x5FNJrHokw6sP96geqpt8mmYA signals=VOL_SPIKE reason: liquidity $33,600 < $40,000
+2026-12-01 02:47:27 FILTERED pork (pump.fun) mint=HjLwExVs4s9LyQ7SYkZpR54RF72LpM2fJEtQEKwLLXdq signals=VOL_SPIKE reason: liquidity $13,060 < $40,000
+2026-12-01 02:50:27 FILTERED Nailong (pump.fun) mint=7B7QjGuTRFQmYanVUo4pPgk5RViZ9WyCgo2QjsGxpump signals=VOL_SPIKE+BUY_RATIO reason: liquidity $10,651 < $40,000
+2026-12-01 02:57:27 FILTERED Jensen (pump.fun) mint=6HC2jGbqeGjB6kEwEHz8rtP39DdHtCgMQzd6M2FJ2hm3 signals=VOL_SPIKE reason: liquidity $35,942 < $40,000
+2026-12-01 03:01:27 FILTERED CATE (fluxbeam) mint=7UadSJP2himFY2Tj7ibEG2n87W9fKWqSHEespZcRKDcN signals=VOL_SPIKE+BUY_RATIO reason: 5m volume $435 < $25,000
+2026-12-01 03:02:57 FILTERED Jensen (pump.fun) mint=6HC2jGbqeGjB6kEwEHz8rtP39DdHtCgMQzd6M2FJ2hm3 signals=VOL_SPIKE+BUY_RATIO reason: 5m volume $18,373 < $25,000
+2026-12-01 03:12:27 FILTERED ELBOCA (meteora) mint=9mASAEJvkTqQa92XcoFLsW8rjXSgHsbsSaz5ub7vPhh5 signals=VOL_SPIKE reason: liquidity $1,630 < $40,000
+2026-12-01 03:13:27 FILTERED jack (pump.fun) mint=J6grDiW7fViY1Cs1onjRs2p9wq6q3nkTdjvyA73HwSo9 signals=VOL_SPIKE+BUY_RATIO reason: liquidity $30,547 < $40,000
+2026-12-01 03:16:27 FILTERED Stonk Cats (pump.fun) mint=HFCK8zbuizh4YXyzVJzpawHr3sUpkmpzWLJkAMeyMBqz signals=VOL_SPIKE+BUY_RATIO reason: liquidity $31,866 < $40,000
+2026-12-01 03:18:27 FILTERED LMSM (meteora) mint=3c7k9BrL1AvDK1ZPdWPnvZh9a8t3pt8SLFCWvP5cvU13 signals=VOL_SPIKE reason: liquidity $1,920 < $40,000
+2026-12-01 03:22:27 FILTERED INFINITE (pump.fun) mint=91P1bLfpAhLVtZF4kuwGgKM3qiUZNMCNkZpVPKMcpump signals=VOL_SPIKE reason: liquidity $1,977 < $40,000
+2026-12-01 03:22:27 FILTERED Stonk Cats (pump.fun) mint=HFCK8zbuizh4YXyzVJzpawHr3sUpkmpzWLJkAMeyMBqz signals=BUY_RATIO reason: 5m volume $23,811 < $25,000
+2026-12-01 03:22:27 FILTERED wake up (meteora) mint=DiEmpbR9Hy46qnUTQSPC1Jvy7sUbpAaYsQ4iUbYpHmiV signals=VOL_SPIKE reason: liquidity $1,965 < $40,000
+2026-12-01 03:26:27 SKIPPED  Stonk Cats (pump.fun) mint=HFCK8zbuizh4YXyzVJzpawHr3sUpkmpzWLJkAMeyMBqz signals=BUY_RATIO reason: entries closed in the last minutes of the run
+2026-12-01 03:27:27 FILTERED SHT (pump.fun) mint=DcNQ31ZUJn1MQZAqMPbB6BKiUAjFTSJ5eGmYHP9Dpump signals=VOL_SPIKE reason: liquidity $15,513 < $40,000
+2026-12-01 03:28:27 FILTERED SHT (pump.fun) mint=CnnvzAFqwq5LVu7nH8P4o1gN74WrSfR95wA6aBJsfzPn signals=VOL_SPIKE+BUY_RATIO reason: liquidity $17,325 < $40,000
+2026-12-01 03:28:27 SKIPPED  ABR (pump.fun) mint=EUN3vcsvrFnaZYkEeH3T9Xo1q2ZzVXpEkph8jRUpump signals=BUY_RATIO reason: entries closed in the last minutes of the run
+2026-12-01 03:29:27 FILTERED LUCIEN (raydium) mint=DsKRa2yomweJn9bqahAr6WAZFAL8ZXySe8Km6Ta3FwZs signals=VOL_SPIKE reason: liquidity $12,127 < $40,000
+2026-12-01 03:29:57 FILTERED NYAN (pump.fun) mint=CKFebT5hgHaQ3oevw9H1QUkkxSmGb59CA5aDC7pzpump signals=VOL_SPIKE reason: liquidity $27 < $40,000
+2026-12-01 03:34:27 FILTERED Pikachu (pump.fun) mint=4TJrLmccsbauXYvDAk4mzgtrfySPGSLTt6gkCwgZZJ3o signals=VOL_SPIKE+BUY_RATIO reason: liquidity $31,247 < $40,000
+2026-12-01 03:37:27 FILTERED LMSM (pump.fun) mint=8i7J5P5uix5qEaaWFBaTZJFFrpCh3uNt2SHxiZFfpump signals=BUY_RATIO reason: liquidity $25,388 < $40,000
+2026-12-01 03:38:27 FILTERED Duckcat (pump.fun) mint=BjHHECc94zPs4FFdV7i4tfBNmVwzDwknTtdDhwcNFftc signals=VOL_SPIKE+BUY_RATIO reason: liquidity $31,849 < $40,000
+2026-12-01 03:38:27 FILTERED GIFTBALL (meteora) mint=7dMHxaR5hmyMKqFq3KFRdDgtXGZFonjpP2ZQytQmzWWe signals=VOL_SPIKE reason: liquidity $2,001 < $40,000
+2026-12-01 03:44:27 FILTERED Reindeer (meteora) mint=Gzx6gqTZ5veGj5C8ZreKhH52EEwng4pjPYThPstERfH signals=VOL_SPIKE+BUY_RATIO reason: liquidity $17,291 < $40,000
+2026-12-01 03:44:27 FILTERED ELBOCA (meteora) mint=AnsEFR1i6UfabFp9noEdiktmgh5Rre7Tgz7nLdM6PZmf signals=VOL_SPIKE reason: liquidity $2,266 < $40,000
+2026-12-01 03:49:27 FILTERED shift (pump.fun) mint=36TC49PTPZ7phBARfsZG71HWWsf6evserdWYAevkpump signals=VOL_SPIKE reason: liquidity $2,814 < $40,000
+2026-12-01 03:49:27 FILTERED Stonk Cats (pump.fun) mint=Bd83pmmhhoBPfKejD6NaFY6EqFocyXUgT9hkWowgis19 signals=VOL_SPIKE reason: liquidity $30,584 < $40,000
+2026-12-01 03:50:27 FILTERED SI (pump.fun) mint=5Gk2AwDWP1c4BNYTmB7Rjp37Gq18df1gpP27zn5Rpump signals=VOL_SPIKE reason: liquidity $2,277 < $40,000
+2026-12-01 03:51:27 FILTERED RETURDED (pump.fun) mint=AnBTkYPJ4nT3PEx54MSV71rNc6fXZ5MvDfxWYCFJpump signals=VOL_SPIKE reason: liquidity $3,580 < $40,000
+2026-12-01 03:53:27 SKIPPED  SICLA (pump.fun) mint=9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump signals=VOL_SPIKE reason: entries closed in the last minutes of the run
+2026-12-01 03:54:27 FILTERED CI (meteora) mint=6HW2WWy31szzKWXFHNLPercxv9nduDqbxh5a7Knhec6R signals=VOL_SPIKE+BUY_RATIO reason: liquidity $28,155 < $40,000
+2026-12-01 03:54:27 FILTERED Pikachu (pump.fun) mint=68DUJRCSsintT6GSHTWLEwG2vZCAydYXE1AHQ4wDfz4g signals=VOL_SPIKE+BUY_RATIO reason: liquidity $30,470 < $40,000
+2026-12-01 03:56:27 FILTERED RURU (pump.fun) mint=Ay7BAakJaqHLUjkubC15ic2Dh8hFWi5pFD8nN9Kppump signals=VOL_SPIKE reason: liquidity $7,392 < $40,000
+2026-12-01 03:59:27 FILTERED WINNING (meteora) mint=H9wphXggpbPrGkhe7jesyCtuSNB99aqPxnvmWbFBwgm9 signals=VOL_SPIKE+BUY_RATIO reason: liquidity $27,758 < $40,000
+2026-12-01 03:59:27 FILTERED AIO (meteora) mint=aioVVDVuNmfxDMxxSnCL3C8XEyBcDnctB9xy9kyo1wB signals=VOL_SPIKE reason: 5m volume $1,990 < $25,000
+2026-12-01 04:01:27 FILTERED WINNING (meteora) mint=H9wphXggpbPrGkhe7jesyCtuSNB99aqPxnvmWbFBwgm9 signals=VOL_SPIKE+BUY_RATIO reason: LP unlocked/unknown
+2026-12-01 04:09:27 FILTERED SNOWCP (pump.fun) mint=8tyRjNzJ87EVhap7MQqzbCoyWkDgQbn5RYrNGvXcmoon signals=VOL_SPIKE+BUY_RATIO reason: 5m volume $7,760 < $25,000
+2026-12-01 04:12:27 FILTERED ABR (pump.fun) mint=EUN3vcsvrFnaZYkEeH3T9Xo1q2ZzVXpEkph8jRUpump signals=BUY_RATIO reason: 5m volume $17,262 < $25,000
+2026-12-01 04:14:27 FILTERED WDF (pump.fun) mint=GnEkqxsCqECVmwzfQKVQu1Lh3Akbn2XvFMtLtysHpump signals=VOL_SPIKE reason: liquidity $68 < $40,000
+2026-12-01 04:15:27 FILTERED jack (pump.fun) mint=4E25xdUrQ8FQp2uVyuX2FEPh4N5wBvu5ywFKxogG2KKq signals=VOL_SPIKE+BUY_RATIO reason: liquidity $19,116 < $40,000
+2026-12-01 04:15:27 FILTERED GROKTIMUS (pump.fun) mint=6Yaign4aLNKRDRdeQQHxkLpGMGPWzaTTMg4S6oPpThGi signals=VOL_SPIKE+BUY_RATIO reason: liquidity $29,828 < $40,000
+2026-12-01 04:15:27 FILTERED INFINITE (meteora) mint=5F25QBCXDYgWbskxTaQ5TFYCL8DFdm6XqWwNCwSSco9x signals=VOL_SPIKE reason: liquidity $3,069 < $40,000
+2026-12-01 04:18:27 FILTERED quanty (pump.fun) mint=GEwrL9tyt3fTyHHar41oKPcMpYnhzbhsE8N6fecTpump signals=VOL_SPIKE reason: liquidity $46 < $40,000
+2026-12-01 04:21:27 FILTERED PumpCredit (meteora) mint=A3qvG2psnZZh6LPfTa6wiToMujhvCg2apMPHFLsDBzSV signals=VOL_SPIKE+BUY_RATIO reason: liquidity $24,643 < $40,000
+2026-12-01 04:26:27 FILTERED PumpCredit (meteora) mint=A3qvG2psnZZh6LPfTa6wiToMujhvCg2apMPHFLsDBzSV signals=VOL_SPIKE+BUY_RATIO reason: LP unlocked/unknown
+2026-12-01 04:27:27 FILTERED FOIDS (meteora) mint=4aX4yF7P3V2pnepbBrXb4CLYX2NCEL6fovYteUS2t8RJ signals=VOL_SPIKE reason: liquidity $31,293 < $40,000
+2026-12-01 04:28:27 FILTERED Shawty (pump.fun) mint=9Hy6aDD8atAoie2zXQK7SbxycjDb1pTqW1a5pj1tpump signals=VOL_SPIKE+BUY_RATIO reason: liquidity $11,574 < $40,000
+2026-12-01 04:32:27 FILTERED Snowball (pump.fun) mint=91jfkJkRJrsPyeUBAVE1WBimftRDQ4LPho4eNygNreqs signals=VOL_SPIKE+BUY_RATIO reason: liquidity $30,830 < $40,000
+2026-12-01 04:32:27 FILTERED jack (pump.fun) mint=C4YeZsegLbWJumQgm4NxKcJhKSDQXsD6PKD8eac3hgfK signals=VOL_SPIKE+BUY_RATIO reason: liquidity $12,648 < $40,000
+2026-12-01 04:32:27 FILTERED Shawty (meteora) mint=Bokg6CzZ1dK6LRJdqCbCJs8XD3xiYBQZai3TWTFa77vz signals=VOL_SPIKE reason: liquidity $34,362 < $40,000
+2026-12-01 04:32:27 FILTERED GROKTIMUS (pump.fun) mint=EWxQr7ZwiHuM4VyvE3H91E4CPAa3V2E98FfUvCCHqfUt signals=VOL_SPIKE reason: liquidity $14,399 < $40,000
+2026-12-01 04:33:27 FILTERED Coin (pump.fun) mint=ES5x676gEW3tnmub94Lcs2zKs9YTcDmCk7ndaMBvXnGw signals=VOL_SPIKE reason: liquidity $12,466 < $40,000
+2026-12-01 04:34:27 FILTERED Billie (pump.fun) mint=2u42KokGTmPvjGoVKWcdZUWMe6Wfxi4uMadnkJZNpump signals=VOL_SPIKE reason: liquidity $9,750 < $40,000
+2026-12-01 04:37:27 FILTERED Snowball (pump.fun) mint=333yvJgYYAAh3cp47ny6qrd9iAQsFaeRsYANRqQSFuTN signals=VOL_SPIKE+BUY_RATIO reason: liquidity $31,522 < $40,000
+2026-12-01 04:37:27 FILTERED NEX Ai (pump.fun) mint=TaW7q8WxUXms1zhGrYvSo62ToftMAx3wy98mmeCh8Xu signals=VOL_SPIKE reason: liquidity $34,183 < $40,000
+2026-12-01 04:42:27 FILTERED NEX Ai (pump.fun) mint=TaW7q8WxUXms1zhGrYvSo62ToftMAx3wy98mmeCh8Xu signals=VOL_SPIKE+BUY_RATIO reason: 5m volume $16,181 < $25,000
+2026-12-01 04:43:27 FILTERED Anthropic (pump.fun) mint=DsAm3vukjPWGwpesQ8WkAMRyRa7AxNzTsMDriwEpump signals=VOL_SPIKE reason: liquidity $11,679 < $40,000
+2026-12-01 04:43:27 FILTERED 100 A (pump.fun) mint=DymL2r3oq24Um9HxFUsAyNWCAz4XHb9FYeL9fuyM3UVh signals=VOL_SPIKE reason: holders 177 < 300
+2026-12-01 04:43:27 FILTERED RURU (meteora) mint=B1J6kHryv7ujEbpJLZJVG1xM6mbCfVYrFFD34f9Qj5kF signals=VOL_SPIKE reason: liquidity $1,681 < $40,000
+2026-12-01 04:44:57 FILTERED Bubba (pump.fun) mint=8RbtcTDA59a2oQ8Feja7yR6obrjHZkVh8goen55jpump signals=VOL_SPIKE reason: liquidity $2,016 < $40,000
+2026-12-01 04:45:57 FILTERED SNOOPY (pump.fun) mint=9WikdN7ktBF92gVeLuw7R7Xq8yEn5VWTNYSz61Nkpump signals=BUY_RATIO reason: liquidity $6,240 < $40,000
+2026-12-01 04:48:57 SKIPPED  100 A (pump.fun) mint=DymL2r3oq24Um9HxFUsAyNWCAz4XHb9FYeL9fuyM3UVh signals=VOL_SPIKE reason: entries closed in the last minutes of the run
+2026-12-01 04:49:27 FILTERED ABR🔥 (pump.fun) mint=36YrnHryFZnYP2dnecmBkYn7MPabs5JCTs8XVF4rpump signals=VOL_SPIKE reason: holders 15 < 300
+2026-12-01 04:54:27 FILTERED LMSM (pump.fun) mint=BuKiAxgUeSWms3Yk76e538ivZMcmNtn7VYYJwVhT8um2 signals=VOL_SPIKE+BUY_RATIO reason: liquidity $9,950 < $40,000
+2026-12-01 04:54:27 FILTERED USBD (orca) mint=VTjoBFPitcSGKc5AwbaKUb64G5g28YsigJcSukhjuQz signals=VOL_SPIKE reason: 5m volume $2,106 < $25,000
+2026-12-01 04:54:27 FILTERED ABR (pump.fun) mint=4n5MMEJ95Q5kpmUdtx5JxEXyyNywkHrAgkDuHdXLC6N4 signals=VOL_SPIKE reason: liquidity $29,832 < $40,000
+2026-12-01 04:56:27 FILTERED RUG (pump.fun) mint=FvUt8mzXUUQHES4yYnwidvVtUzZwUH3BLR2jcEteRUG signals=BUY_RATIO reason: liquidity $9,149 < $40,000
+2026-12-01 05:04:27 FILTERED Antigravit (pump.fun) mint=CfwvHk9TxXX3gnsbFJA5yyzFEYDYiKUPAvJnLv9kDzED signals=VOL_SPIKE reason: holders 174 < 300
+2026-12-01 05:07:57 FILTERED SICLA (pump.fun) mint=9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump signals=BUY_RATIO reason: 5m volume $12,423 < $25,000
+2026-12-01 05:09:27 FILTERED 황비 (pump.fun) mint=BNZWRpuAucs4Py3zMiv1HrS6rXoyXNuqWVTEuMEgxUU3 signals=VOL_SPIKE+BUY_RATIO reason: liquidity $21,065 < $40,000
+2026-12-01 05:09:27 SKIPPED  Antigravit (pump.fun) mint=CfwvHk9TxXX3gnsbFJA5yyzFEYDYiKUPAvJnLv9kDzED signals=VOL_SPIKE reason: entries closed in the last minutes of the run
+2026-12-01 05:09:27 FILTERED 황비 (pump.fun) mint=383xaCPwBrmWi6ovtMf5chC8wxhVDFy75sLXgewsNYiD signals=VOL_SPIKE reason: liquidity $19,445 < $40,000
+2026-12-01 05:09:27 FILTERED KETTL (meteora) mint=FMQ3doPZYc8kft3yCoMEogawD5htAuymYRUcyrpbajfB signals=VOL_SPIKE reason: liquidity $31,876 < $40,000
+2026-12-01 05:10:57 FILTERED KG (pump.fun) mint=6pXwgdQXACA12WcaTYTPMqewKeGLHE4WNS6drWBSpump signals=VOL_SPIKE reason: liquidity $6,003 < $40,000
+2026-12-01 05:14:27 FILTERED DCTY (meteora) mint=7zNEtdqTj2aLrovPepDY6KhemmVWC99JNznot9h4z7Wv signals=VOL_SPIKE+BUY_RATIO reason: liquidity $12,101 < $40,000
+2026-12-01 05:14:27 FILTERED 황비 (pump.fun) mint=EiqANsEKMa15ozJqjWVyaNjWiTPmgJS2C9RM2HBN1op7 signals=VOL_SPIKE reason: liquidity $15,594 < $40,000
+2026-12-01 05:15:27 FILTERED KRUSTY (pump.fun) mint=6dsryDSxzioGoqnPqqbJeqqF3dDk5DpzqsFnntujpump signals=VOL_SPIKE reason: liquidity $21,171 < $40,000
+2026-12-01 05:20:27 FILTERED NUKUMO (fluxbeam) mint=9RW2SsaqKyPBjFEpD2DpaTrxpKpK4QYAuM6J6g4eu3zX signals=VOL_SPIKE+BUY_RATIO reason: 5m volume $729 < $25,000
+2026-12-01 05:20:27 SKIPPED  KRUSTY (pump.fun) mint=6dsryDSxzioGoqnPqqbJeqqF3dDk5DpzqsFnntujpump signals=VOL_SPIKE reason: entries closed in the last minutes of the run
+2026-12-01 05:25:27 FILTERED KRUSTY (meteora) mint=F2mXBM4JUNrBykJmc6EGJwiLe9QvvgmFwTHc3KnVScUc signals=VOL_SPIKE+BUY_RATIO reason: liquidity $28,632 < $40,000
+2026-12-01 05:27:27 FILTERED MOG (pump.fun) mint=HHFVADKRiqV3ZbjqVJfHTCG8oJEn9VLuPF9oywzbpump signals=VOL_SPIKE reason: liquidity $2,838 < $40,000
+2026-12-01 05:30:27 FILTERED STURTLE (fluxbeam) mint=99gFtygzYaEjRssnXsx8WRPBvpA8CMKwMxFJNHp5BCmb signals=VOL_SPIKE reason: 5m volume $393 < $25,000
+2026-12-01 05:30:27 FILTERED GROKTIMUS (meteora) mint=Fc6ppDmbvdrxne4XxSu4fih2j1mvVoEMFsH6akaJjBpR signals=VOL_SPIKE reason: liquidity $2,486 < $40,000
+2026-12-01 05:36:27 FILTERED DUNEX (pump.fun) mint=7XYTX4MFUavkVGLB3B9nrSAVaqcQbgy2vFr459kumoon signals=VOL_SPIKE+BUY_RATIO reason: 5m volume $9,802 < $25,000
+2026-12-01 05:36:27 FILTERED NOF (pump.fun) mint=B3zoiVnSK5WtGDXEfQB9pLDXpT3LZzXafUsjon2Lpump signals=VOL_SPIKE+BUY_RATIO reason: liquidity $13,659 < $40,000
+2026-12-01 05:41:27 FILTERED DUNEX (pump.fun) mint=7XYTX4MFUavkVGLB3B9nrSAVaqcQbgy2vFr459kumoon signals=BUY_RATIO reason: liquidity $0 < $40,000
+2026-12-01 05:41:27 FILTERED INFINITE (pump.fun) mint=FhpprGeqQFgSyoiDseWcfUYwdufvy8N2EuNutEy7QPmu signals=VOL_SPIKE reason: liquidity $12,585 < $40,000
+2026-12-01 05:43:27 FILTERED ELF (pump.fun) mint=8NJV8DizLxKhjbFqaYEDTXuHj28BZvWGYVCSrwJMpump signals=VOL_SPIKE reason: liquidity $4,655 < $40,000
+2026-12-01 05:49:27 FILTERED Mbio (pump.fun) mint=BhUnp7r1D8b6QQjuX4viHNadYvWrwEZZToSQrUwSpump signals=VOL_SPIKE+BUY_RATIO reason: liquidity $4,833 < $40,000
+2026-12-01 05:49:27 FILTERED PORK (pump.fun) mint=GjKWAiecr2EYGTaBkERowwGBZyrW9JZS3ogHDBo3tXHr signals=VOL_SPIKE reason: liquidity $293 < $40,000
+2026-12-01 05:51:27 FILTERED KRUSTY (pump.fun) mint=HGcr36mo4WC1EjGHcb83ArBYMAt5siPBXDjn23X1Hg43 signals=VOL_SPIKE+BUY_RATIO reason: liquidity $20,925 < $40,000
+2026-12-01 05:56:27 FILTERED WALL (pump.fun) mint=CXB6EBQTtYBU1xxuVGRPjtfeFSeQwKvdFAZZGMAGpump signals=VOL_SPIKE reason: liquidity $2,027 < $40,000
+2026-12-01 05:56:27 FILTERED KRUSTY (pump.fun) mint=CSnqr15C6KWtxyU7YQ7RVeSgWNsZnQyBE48m3GhFZFCM signals=VOL_SPIKE reason: holders 169 < 300
+2026-12-01 06:01:27 FILTERED WCI6900 (pump.fun) mint=9tYWtgqDfiGhA14pgFQuWLpxw1GGQzMbjbFvCnb2YT7U signals=VOL_SPIKE+BUY_RATIO reason: liquidity $21,339 < $40,000
+2026-12-01 06:01:27 FILTERED KRUSTY (pump.fun) mint=8grisAbfYzuwu1yS6kXFYdt1QoXXTUMQDdSXpUA6eUYw signals=VOL_SPIKE+BUY_RATIO reason: liquidity $10,587 < $40,000
+2026-12-01 06:01:57 SKIPPED  KRUSTY (pump.fun) mint=CSnqr15C6KWtxyU7YQ7RVeSgWNsZnQyBE48m3GhFZFCM signals=VOL_SPIKE reason: entries closed in the last minutes of the run
+2026-12-01 06:04:27 FILTERED jack (pump.fun) mint=G3CvZq9PoZoyPbQCznprPJrUGidNC8KyBNt6wrbxpump signals=BUY_RATIO reason: liquidity $4,677 < $40,000
+2026-12-01 06:06:27 FILTERED KINGKOOP (pump.fun) mint=A3ta3Xzfb5xT6SoVEEqhaJLoBKyL7q2rzdPyLZ9WSY19 signals=VOL_SPIKE reason: holders 115 < 300
+2026-12-01 06:09:27 FILTERED BARN (meteora) mint=BdMbFzYobtPDrsrnmFyHqv8upBQhoSgUtv8HsMg187RA signals=VOL_SPIKE reason: liquidity $32,606 < $40,000
+2026-12-01 06:16:27 FILTERED Froggie (pump.fun) mint=5bF59DEaL6hrdG2dbhW6JCQK4jC1w5zvByS5JdqojQ9r signals=VOL_SPIKE reason: liquidity $13,488 < $40,000
+2026-12-01 06:16:27 FILTERED 旺柴 (meteora) mint=FwY78ELviRrY9sjZkSQUbycrpKEgaBwXF3Xz5uneYSQv signals=VOL_SPIKE reason: liquidity $29,973 < $40,000
+2026-12-01 06:16:57 SKIPPED  KINGKOOP (pump.fun) mint=A3ta3Xzfb5xT6SoVEEqhaJLoBKyL7q2rzdPyLZ9WSY19 signals=HOLDER_GROWTH reason: entries closed in the last minutes of the run
+2026-12-01 06:17:27 FILTERED KarenBench (pump.fun) mint=9o1UbHorQQCsguFF4LCb7xc5EaAzETUPjqcTFAh2pump signals=VOL_SPIKE reason: liquidity $14,414 < $40,000
+2026-12-01 06:21:27 FILTERED Froggie (pump.fun) mint=7V5yBB6LTwG7DQC7ARc27ELAwH9VvixzJn6vtNDDKBgP signals=VOL_SPIKE reason: liquidity $19,514 < $40,000
+2026-12-01 06:26:27 FILTERED FOLD (meteora) mint=3VRwB8U8h1LyAzHuCKPbi2azFV6asEjwVQwagaXv4CL8 signals=VOL_SPIKE reason: liquidity $2,631 < $40,000
+2026-12-01 06:29:27 FILTERED xoxa (pump.fun) mint=7zrK5g6gpstyhRaUiSxx9tekyXqYN1k2gYCNptX1pump signals=VOL_SPIKE reason: liquidity $14,958 < $40,000
+2026-12-01 06:34:27 FILTERED Stonk Cats (pump.fun) mint=HWaRqt1XH1YyqcYVo1c1bu6HJmXGCyUTebiqGmXLgN26 signals=BUY_RATIO reason: liquidity $38,315 < $40,000
+2026-12-01 06:36:27 FILTERED KRUSTY (pump.fun) mint=Cozb4Ac5W3CGXzRiQ6p2ZzE1FEAobz6VTYCKu9tFbwLt signals=VOL_SPIKE+BUY_RATIO reason: liquidity $10,597 < $40,000
+2026-12-01 06:36:27 FILTERED Stonk Cats (pump.fun) mint=HWaRqt1XH1YyqcYVo1c1bu6HJmXGCyUTebiqGmXLgN26 signals=BUY_RATIO reason: 5m volume $16,736 < $25,000
+2026-12-01 06:36:27 FILTERED packlings (meteora) mint=EBUBjv6R4mBJXWtVfP6KM1JrJQnCiCsF682Az6YJZ7Dd signals=VOL_SPIKE reason: liquidity $31,174 < $40,000
+2026-12-01 06:41:27 FILTERED Estgate (pump.fun) mint=FoiE2Tx8CfUQDSSnCNy75KbPt3WDauzPbwpnwNcVpump signals=VOL_SPIKE+BUY_RATIO reason: 5m volume $18,245 < $25,000
+2026-12-01 06:41:27 FILTERED Froggie (pump.fun) mint=9csDPASDxexrgj2PLXa5ke85MsNXX1vJ1VFj63Ph4pjy signals=VOL_SPIKE reason: liquidity $20,106 < $40,000
+2026-12-01 06:41:27 FILTERED Orange (meteora) mint=stuEQ4gP8EvBXrDnVUMrmb1sbdHLf65VYDy99FYgEMb signals=VOL_SPIKE reason: holders 208 < 300
+2026-12-01 06:41:27 FILTERED LMSM (pump.fun) mint=GTvsLyunu6b7QJi5CihSTz1BZstnakmH9oBL4wEi7wB3 signals=VOL_SPIKE reason: liquidity $9,896 < $40,000
+2026-12-01 06:45:27 FILTERED Grok AI (pump.fun) mint=ELqFwXuxkX7eAk7M7Lq5aAPNUUnD6YGbd2KMo3UVpump signals=VOL_SPIKE reason: liquidity $12,088 < $40,000
+2026-12-01 06:46:57 FILTERED Estgate (pump.fun) mint=FoiE2Tx8CfUQDSSnCNy75KbPt3WDauzPbwpnwNcVpump signals=BUY_RATIO reason: liquidity $0 < $40,000
+2026-12-01 06:46:57 FILTERED Orange (meteora) mint=stuEQ4gP8EvBXrDnVUMrmb1sbdHLf65VYDy99FYgEMb signals=VOL_SPIKE reason: LP unlocked/unknown
+2026-12-01 06:51:27 FILTERED Slacx (pump.fun) mint=BMMA8gv7KCGXyuWmdf8zrtREUr1rwrpgVoqeP9B8moon signals=VOL_SPIKE+BUY_RATIO reason: 5m volume $16,240 < $25,000
+2026-12-01 06:56:27 FILTERED Slacx (pump.fun) mint=BMMA8gv7KCGXyuWmdf8zrtREUr1rwrpgVoqeP9B8moon signals=BUY_RATIO reason: liquidity $0 < $40,000
+2026-12-01 06:57:27 FILTERED TRUMP (meteora) mint=5vTTMr8LQZm1PgPAKtiYVDsuSGdAA75ZRaviKPDS9Cx5 signals=VOL_SPIKE+BUY_RATIO reason: liquidity $25,147 < $40,000
+2026-12-01 06:57:27 FILTERED Froggie (pump.fun) mint=HTHewzQ8qEvm1BG7PE4hvau112P7Q8PtMhNuHFygbuwr signals=VOL_SPIKE reason: liquidity $20,623 < $40,000
+2026-12-01 06:57:27 FILTERED MONERO (fluxbeam) mint=FmtLqHsLhCpMPVeqaA7oVdPBXwYDSb27Afu7Y733PA5E signals=VOL_SPIKE reason: 5m volume $408 < $25,000
+2026-12-01 07:01:27 FILTERED MUUNGKEY (meteora) mint=ABzkKrKMjR5dyGK4yZq5eJDj9xKSyWRjhBpEB1zAWGR signals=VOL_SPIKE reason: liquidity $1,890 < $40,000
+2026-12-01 07:01:27 FILTERED USDT (raydium) mint=EqnhYrguZgRQQo44Se2q1fzxwp1PJ65XQfGa5tvxW2U1 signals=VOL_SPIKE reason: liquidity $11 < $40,000
+2026-12-01 07:07:27 FILTERED PREDICT (pump.fun) mint=BtA5GdrNGkEbf4bAndRZmnRxcp2KkM4YDQrMa6meQSUp signals=VOL_SPIKE+BUY_RATIO reason: liquidity $30,928 < $40,000
+2026-12-01 07:07:27 FILTERED WEIRDCORE (pump.fun) mint=5Bca3oUBDCawrf5WCShW25d2jLJ6hVLXXTn9kpLspump signals=BUY_RATIO reason: liquidity $4,263 < $40,000
+2026-12-01 07:13:27 FILTERED NongHanami (pump.fun) mint=8mNcWzMX7DXUG2R2MNCA9Vp8i6Gfhe7KW7y3PKPS4iZW signals=VOL_SPIKE reason: liquidity $14,565 < $40,000
+2026-12-01 07:13:27 FILTERED Artcoin (pump.fun) mint=9XDJYhsfnv2bB8fx7A5AEuYHG9h9kZYy9cvWUtxviev4 signals=VOL_SPIKE reason: liquidity $13,745 < $40,000
+2026-12-01 07:16:27 FILTERED Rajabik (pump.fun) mint=Asie2xTtutUwgkhcDScTpeJLEjPM2iK7ysHPPdew1RHk signals=VOL_SPIKE reason: liquidity $8,051 < $40,000
+2026-12-01 07:18:27 FILTERED Decembull (meteora) mint=2qqdxVNkxRpaH5CV5aYcew4fEGA51JapmWZcE6KsbyRA signals=VOL_SPIKE reason: liquidity $4,212 < $40,000
+2026-12-01 07:18:27 FILTERED NEX Ai (pump.fun) mint=5FBZiJzg4tGPsDdX5Qr5s1ScMtrRBqSApvM7uG9QktUd signals=VOL_SPIKE reason: liquidity $32,983 < $40,000
+2026-12-01 07:22:27 FILTERED PREDICT (pump.fun) mint=BtA5GdrNGkEbf4bAndRZmnRxcp2KkM4YDQrMa6meQSUp signals=BUY_RATIO reason: 5m volume $15,898 < $25,000
+2026-12-01 07:27:27 FILTERED Mirumi (meteora) mint=2sD3wQbeZDLdETZPSjh2LeCuSkk12tSjV4QbNpmTaLfg signals=VOL_SPIKE reason: liquidity $1,318 < $40,000
+2026-12-01 07:30:27 FILTERED MEME (pump.fun) mint=ACRpLggShPRZ5JJx82awLDdLiar8zgts3XBbcnWMpump signals=BUY_RATIO reason: liquidity $3,654 < $40,000
+2026-12-01 07:30:27 FILTERED NEX Ai (pump.fun) mint=5FBZiJzg4tGPsDdX5Qr5s1ScMtrRBqSApvM7uG9QktUd signals=BUY_RATIO reason: 5m volume $17,481 < $25,000
+2026-12-01 07:32:27 FILTERED KRUSTY (pump.fun) mint=DwqTkngj68VUwA7ofSm2zjRsX5FnJzT8r4qHx8zJSr2o signals=VOL_SPIKE+BUY_RATIO reason: liquidity $10,540 < $40,000
+2026-12-01 07:36:27 FILTERED 洋洋 (pump.fun) mint=CfUGHRRtJrf64G6rH7xEA8zS47NrsotxhpSPz7ZfuEYP signals=VOL_SPIKE+BUY_RATIO reason: liquidity $29,660 < $40,000
+2026-12-01 07:36:27 FILTERED PIGOGO (meteora) mint=HoJbDsTERatLBC622avyf18LruSUVGwut1HuAiZHTkf5 signals=VOL_SPIKE+BUY_RATIO reason: liquidity $0 < $40,000
+2026-12-01 07:36:27 FILTERED 康业伟 (pump.fun) mint=9f2xEN1FFrdzudrDoeFYrxNCT6i5B2NSox82PBTL5RgY signals=VOL_SPIKE+BUY_RATIO reason: liquidity $0 < $40,000
+2026-12-01 07:36:27 FILTERED Anthropic (pump.fun) mint=F4GriUUie5FqcAbtkdh8cpFAQaBTDrRfENgusBYQKXjF signals=VOL_SPIKE reason: liquidity $30,463 < $40,000
+2026-12-01 07:41:27 INFO     end cycles=690 open=1 closed=4 failed_exits=1 (open positions stay open; no sale is invented)
