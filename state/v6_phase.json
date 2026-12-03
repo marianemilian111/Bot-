@@ -1,0 +1,33 @@
+{
+ "phase": "DONE",
+ "verdict": "INSUFICIENT (validation: < 30 closed or < 7 covered days in 14 days)",
+ "final": {
+  "phase": "VALIDATION",
+  "since": "2026-11-19T00:00:49+00:00",
+  "closed": 4,
+  "baseline_closed": 4,
+  "days_with_12h_coverage": 0,
+  "coverage_min_per_day": {
+   "2026-11-18": 298,
+   "2026-11-19": 344,
+   "2026-11-20": 322,
+   "2026-11-21": 270,
+   "2026-11-22": 284,
+   "2026-11-23": 278,
+   "2026-11-24": 345,
+   "2026-11-25": 281,
+   "2026-11-26": 345,
+   "2026-11-27": 338,
+   "2026-11-28": 320,
+   "2026-11-29": 336,
+   "2026-11-30": 108,
+   "2026-12-01": 85
+  },
+  "draws_with_more_than_one_option": 5,
+  "elapsed_days": 14.34
+ },
+ "previous": {
+  "phase": "VALIDATION",
+  "since": "2026-11-19T00:00:49+00:00"
+ }
+}
